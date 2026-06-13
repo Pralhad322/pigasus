@@ -1,0 +1,41 @@
+# Vivado/Vitis generated state
+.Xil/
+.ipcache/
+*.jou
+*.log
+*.str
+*.debug
+*.backup.*
+*.pb
+*.wdb
+*.wcfg
+*.vcd
+*.ltx
+*.xclbin
+*.xo
+*.dcp
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# Generated build directories
+vivado_sim/sim/project*/
+vivado_sim/sim/xsim_axis_build/
+vivado_sim/synth/project*/
+vivado_sim/synth/reports/
+vivado_sim/synth/reports_xrt_kernel/
+vivado_sim/package/exports/
+vivado_sim/package/ip_repo/
+vivado_sim/package/work_*/
+vivado_sim/vitis/build_u55c_hw/
+
+# Local host build output
+vivado_sim/host/fast_pm_host
+
+# Editor and OS noise
+.vscode/
+*.swp
+*~
